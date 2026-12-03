@@ -24,7 +24,7 @@ const STEPS = [
 		shot: 'logged',
 		kicker: 'Breakfast',
 		title: 'It keeps up.',
-		text: 'Meals land on one living timeline in the order you ate them, with Peck’s short notes tucked in between. No tabs, no forms.',
+		text: 'Meals land on one living timeline in the order you ate them, with Peck’s short notes tucked in between.',
 		alt: 'Eggs on toast logged to breakfast on the Today timeline, with an Undo toast.',
 	},
 	{
@@ -45,7 +45,7 @@ const STEPS = [
 		shot: 'evening',
 		kicker: 'Evening',
 		title: 'It wraps up. Kindly.',
-		text: 'One gentle summary closes the day. No streaks to break, no angry red numbers, and tomorrow is a fresh page.',
+		text: 'One gentle summary closes the day. Tomorrow starts a fresh page.',
 		alt: 'The evening wrap-up: “That’s a wrap. A really even day.”',
 	},
 ];
@@ -80,7 +80,7 @@ const Day = () => {
 		<section id='day' className={s.jacket} aria-labelledby='day-title'>
 			<Grid $isFixed>
 				<Col $m='1/7' $l='1/9' className={s.head}>
-					<p className={s.eyebrow}>A day with Peck</p>
+					<p className={s.eyebrow}>An illustrated day with Peck</p>
 					<h2 id='day-title' className={s.title}>
 						A coach that walks your day <em>with you.</em>
 					</h2>

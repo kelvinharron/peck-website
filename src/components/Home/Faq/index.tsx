@@ -15,11 +15,11 @@ import s from './styles.module.scss';
 const QUESTIONS = [
 	{
 		q: 'Do I need to weigh everything?',
-		a: 'No. Describe it roughly, like “chicken salad with olive oil dressing”, or snap a photo, and Peck estimates. Weigh things when you want precision, and stay consistent the rest of the time.',
+		a: 'No. Describe it roughly, like “chicken salad with olive oil dressing”, or use a photo with Plus, and Peck estimates. Weigh things when you want precision, and stay consistent the rest of the time.',
 	},
 	{
 		q: 'What if Peck’s estimate is off?',
-		a: 'Tell Peck what to change, like “it was one slice, not two”, or nudge each item with Less, More and Remove. Peck keeps your version.',
+		a: 'Check the suggested foods and portions before logging. You can edit a meal after saving it, too.',
 	},
 	{
 		q: 'Do I need an account?',
@@ -27,19 +27,15 @@ const QUESTIONS = [
 	},
 	{
 		q: 'Where is my data kept?',
-		a: 'In your own iCloud, so it follows you to a new iPhone. Progress photos stay on your device, and you can export everything as a CSV.',
+		a: 'On this iPhone. The diary does not sync to a new phone. Before switching, use Export in Settings to save a readable copy.',
 	},
 	{
 		q: 'Is Peck free?',
-		a: 'Yes. Logging is free for good. Peck Plus adds unlimited estimates from words and photos, every coaching note, no adverts and widgets.',
+		a: 'Yes. You can log manually, scan barcodes and track your totals for free. Plus adds photo estimates, unlimited AI suggestions and widgets.',
 	},
 	{
 		q: 'Which languages does Peck speak?',
-		a: 'English, Español, Català, Français and Português, inside the app as well as here.',
-	},
-	{
-		q: 'Is there an Android version?',
-		a: 'Not yet. iPhone comes first, and Google Play is on the way.',
+		a: 'English, Español, Català, Français and Português, in the iPhone app.',
 	},
 	{
 		q: 'Is Peck medical advice?',

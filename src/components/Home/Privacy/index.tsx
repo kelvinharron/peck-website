@@ -14,10 +14,18 @@ import s from './styles.module.scss';
 // Constants
 // ------------
 const POINTS = [
-	{ title: 'No sign-in. Ever.', text: 'No account to make, no password to forget, nothing to leak.' },
-	{ title: 'Your iCloud, not ours.', text: 'Your meals and notes sync through your own iCloud. We never see them.' },
-	{ title: 'Photos stay put.', text: 'Progress photos live on your iPhone and nowhere else.' },
-	{ title: 'Yours to take.', text: 'Export everything as a CSV whenever you like. Delete it and it’s gone.' },
+	{
+		title: 'Your diary stays on this iPhone.',
+		text: 'Peck stores your meals and progress photos on this device. Before changing phones or deleting the app, export a readable copy from Settings.',
+	},
+	{
+		title: 'AI estimates are optional.',
+		text: 'With your permission, Peck sends meal descriptions, selected meal photos or food details to Google Gemini for an estimate. You can log meals manually and change your choice in Settings.',
+	},
+	{
+		title: 'You choose what to share.',
+		text: 'Connect Apple Health to share the measurements you choose. When you export your diary, you decide whether to include photos.',
+	},
 ];
 
 // Component
@@ -38,7 +46,7 @@ const Privacy = () => {
 						Privacy
 					</p>
 					<h2 id='privacy-title' className={s.title} data-reveal>
-						What you eat is nobody&rsquo;s business <em>but yours.</em>
+						Where does <em>my diary go?</em>
 					</h2>
 					<a className={s.link} href={asset('/privacy-policy.html')} data-reveal>
 						Read the privacy policy

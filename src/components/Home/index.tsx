@@ -1,6 +1,5 @@
 // Imports
 // ------------
-import Compare from './Compare';
 import Composer from './Composer';
 import Day from './Day';
 import Faq from './Faq';
@@ -29,7 +28,6 @@ const Home = (_props: I.HomeProps) => (
 			<Composer />
 			<Day />
 			<Features />
-			<Compare />
 			<Privacy />
 			<Plans />
 			<Faq />

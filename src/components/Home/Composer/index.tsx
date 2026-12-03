@@ -37,10 +37,10 @@ const MOOD: Record<Phase, PeckMood> = {
 };
 
 const OTHER_WAYS = [
-	{ title: 'Snap the plate', text: 'Peck spots each item on it and estimates them one by one.', tag: 'Plus' },
-	{ title: 'Scan a barcode', text: 'For the packet stuff, when you want it exact.' },
-	{ title: 'Your usuals', text: 'Start typing “overnight oats” and it’s already there.' },
-	{ title: 'Fix it by talking', text: '“It was one slice, not two.” Peck redoes the maths.' },
+	{ title: 'Snap the plate', text: 'Use a meal photo as the starting point for an estimate.', tag: 'Plus' },
+	{ title: 'Scan a barcode', text: 'Look up a packaged food, then enter your portion.' },
+	{ title: 'Your usuals', text: 'Save a favourite to use it again.' },
+	{ title: 'Check the portions', text: 'Review the estimate and adjust what goes into your diary.' },
 ];
 
 const MAX_LOGGED = 2;
@@ -161,9 +161,8 @@ const Composer = () => {
 						Wing it. <em>Peck does the maths.</em>
 					</h2>
 					<p className={s.lede} data-reveal>
-						No scales, no barcode hunts, no scrolling through forty search results. Describe it the way
-						you&rsquo;d text a friend, or just snap the plate, and Peck&rsquo;s estimate grows right out of
-						the bar.
+						Type a meal the way you’d text a friend. This demo shows an example estimate. In the app, the
+						foods and portions you enter affect the result.
 					</p>
 
 					<p className={s.tip} data-reveal>
@@ -188,9 +187,9 @@ const Composer = () => {
 					<figure className={s.demo} data-reveal='late'>
 						<figcaption className={s.srOnly}>
 							A looping demo. Typing &ldquo;two eggs scrambled in butter on toasted granary bread&rdquo;
-							into Peck gives an estimate of about 405 calories, broken down into eggs, butter and bread,
-							with protein, carbs and fat. Later, a photo of a salmon dinner is snapped and Peck estimates
-							each item on the plate.
+							in this example shows an estimate of about 405 calories, broken down into eggs, butter and
+							bread, with protein, carbs and fat. Later, a photo of a salmon dinner is snapped and Peck
+							estimates each item on the plate.
 						</figcaption>
 
 						<div ref={stageRef} className={s.screen} data-phase={phase} aria-hidden='true'>

@@ -19,9 +19,6 @@ const StoreBadges = ({ className, isCentered = false }: I.StoreBadgesProps) => (
 				<img src={asset('/app-store-badge.svg')} alt='' width={150} height={50} />
 			</picture>
 		</a>
-
-		{/* NOTE • A text chip, not a greyed-out Play badge — Google's badge rules don't allow recolouring it */}
-		<span className={s.soon}>Android coming soon</span>
 	</div>
 );
 

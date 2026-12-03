@@ -86,7 +86,7 @@ const Features = () => {
 						Why Peck
 					</p>
 					<h2 id='features-title' className={s.title} data-reveal>
-						Everything a pal should be. <em>Nothing a nag would.</em>
+						What’s in <em>my diary?</em>
 					</h2>
 				</Col>
 			</Grid>
@@ -154,16 +154,16 @@ const Features = () => {
 					<span className={s.sleepy}>
 						<Mascot mood='sleepy' />
 					</span>
-					<h3 className={s.tileTitle}>Never nags. Never shames.</h3>
-					<p className={s.tileText}>
-						No streak guilt, no warning lights. Had the whole pizza? It&rsquo;s logged, and tomorrow&rsquo;s
-						a fresh page.
-					</p>
+					<h3 className={s.tileTitle}>Reminders on your schedule.</h3>
+					<p className={s.tileText}>Choose when Peck checks for missing meals, or leave reminders off.</p>
 				</Col>
 
 				<Col as='article' $m='4/7' $l='5/9' className={s.tile} data-reveal='late'>
 					<h3 className={s.tileTitle}>Say it, snap it, scan it.</h3>
-					<p className={s.tileText}>Typing is fastest. Everything else is one tap behind the +.</p>
+					<p className={s.tileText}>
+						Search for a food, scan its barcode or pick a favourite. With Plus, you can also log from a
+						photo.
+					</p>
 					<ul className={s.menu}>
 						{WAYS.map(way => (
 							<li key={way}>{way}</li>
@@ -174,8 +174,8 @@ const Features = () => {
 				<Col as='article' $m='1/7' $l='9/13' className={s.tile} data-tone='health' data-reveal>
 					<h3 className={s.tileTitle}>Apple Health, built in.</h3>
 					<p className={s.tileText}>
-						Sleep and steps arrive on their own, so Peck never asks what it already knows. &ldquo;Up after
-						7h 20m in bed&rdquo; just appears.
+						If you connect Apple Health, Peck can show your steps and last night’s sleep alongside your
+						meals.
 					</p>
 					<span className={s.pill}>Up after 7h 20m in bed</span>
 				</Col>
@@ -194,7 +194,7 @@ const Features = () => {
 
 				<Col as='article' $m='4/7' $l='7/13' className={s.tile} data-tone='bubble' data-reveal='late'>
 					<h3 className={s.tileTitle}>Speaks your language.</h3>
-					<p className={s.tileText}>Peck chats in five languages, inside the app as well as here.</p>
+					<p className={s.tileText}>Use Peck on iPhone in any of these five languages.</p>
 					<ul className={s.langs}>
 						{LANGUAGES.map(language => (
 							<li key={language}>{language}</li>

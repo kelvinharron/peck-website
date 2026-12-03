@@ -118,8 +118,8 @@ const Hero = () => {
 					</h1>
 
 					<p className={s.lede} data-hero-in>
-						Tell Peck what you ate in your own words, or snap the plate. It works out the numbers, notices
-						the patterns and talks you through your day. A coach, not a spreadsheet.
+						Tell Peck what you ate and it estimates the calories, protein, carbs and fat. Check the
+						portions, then save breakfast to your diary. With Plus, you can start with a photo.
 					</p>
 
 					<div className={s.actions} data-hero-in>

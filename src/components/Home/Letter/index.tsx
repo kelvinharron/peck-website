@@ -17,8 +17,8 @@ import s from './styles.module.scss';
 // ------------
 // NOTE • Each line is a paragraph; words wrapped in *asterisks* get the accent
 const LETTER = [
-	'You made me weigh my rice. You made me choose between forty-seven kinds of chicken. You turned dinner into a maths test and lunch into a guilt trip.',
-	"*It's not me. It's you.*",
+	'I remember the butter on the toast. Two eggs, a splash of milk in my coffee. How many grams? I couldn’t tell you.',
+	'*Can we start with what I remember?*',
 ];
 
 const MOTION_OK = { isMotionOk: '(prefers-reduced-motion: no-preference)' };
@@ -87,9 +87,9 @@ const Letter = () => {
 					<p className={s.eyebrow}>An open letter</p>
 
 					<h2 id='pal-title' className={s.salutation}>
-						Dear MyFitnessPal,
+						Dear food diary,
 						<br />
-						<span>you ain&rsquo;t my pal.</span>
+						<span>about breakfast…</span>
 					</h2>
 
 					<div className={s.body} data-letter-body>
@@ -112,8 +112,8 @@ const Letter = () => {
 							<Mascot mood='proud' />
 						</div>
 						<p>
-							<span className={s.signName}>Signed, everyone who gave up on a food diary.</span>
-							<span className={s.signNote}>So we hatched something friendlier.</span>
+							<span className={s.signName}>With love, a toast enthusiast.</span>
+							<span className={s.signNote}>P.S. The butter went right to the edges.</span>
 						</p>
 					</div>
 				</Col>

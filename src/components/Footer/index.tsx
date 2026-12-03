@@ -36,8 +36,7 @@ const Footer = (_props: I.FooterProps) => (
 			</nav>
 
 			<p className={s.legal}>
-				&copy; 2026 Kelvin Harron. MyFitnessPal is a trademark of its owner. Peck isn&rsquo;t affiliated with
-				it, we just think you deserve a better pal.
+				&copy; 2026 Kelvin Harron. <a href='https://github.com/12-Studio/Tackl'>Built with Tackl</a>
 			</p>
 		</div>
 	</footer>

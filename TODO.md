@@ -12,22 +12,15 @@ Work left on the Tackl rebuild. Tick items off in the PR that does them.
   - the salmon dinner photo (our own estimate, 617 kcal)
 - [ ] **Numbers elsewhere.** Check the Today in numbers tile (1,182 kcal left, 77/130 g protein…) and the widget tile in `Features` against the real app.
 - [ ] **A real photo for the photo demo.** Swap the drawn `Plate` for a photo of a real plate that the app actually estimated, if it looks better.
-- [ ] **Copy matches what shipped.** The site follows the Peck 2.0 redesign decisions. Confirm each one before launch:
-  - Data in the user's own iCloud, no sign-in, progress photos on device only, CSV export
-  - Free: 3 text estimates a day, a few questions, one full coaching note, ads only inside sheets
-  - Plus: photo estimates, unlimited estimates, every note, no ads, widgets; monthly and yearly; the free week ends by itself
-  - Apple Health sleep and steps, the five languages
-
 ## Before going live
 
 - [ ] Switch GitHub Pages to deploy from GitHub Actions (Settings → Pages → Source), so `.github/workflows/pages.yml` publishes the export.
 - [ ] Run Lighthouse (`bun run lighthouse`) and fix anything under the thresholds in `lighthouserc.js`.
-- [ ] Legal sanity check on naming MyFitnessPal in the letter and the footer disclaimer.
 - [ ] Translate the homepage into Español, Català, Français and Português (the old site had all five; the privacy policies still do).
 - [ ] Check the share card (`app/(site)/opengraph-image.tsx`) in a link preview.
 
 ## Tidy-up
 
 - [ ] Delete the old site's unused screenshots (`public/shot-daily*.png`, `public/shot-home*.png`) once nothing external links to them.
-- [ ] Swap the "Android coming soon" chip for the real Google Play badge and link when it's live.
+- [ ] Add a Google Play badge once a public listing is confirmed.
 - [ ] If analytics are added, restore Tackl's CookieBar (see `app/(site)/Providers.tsx`) and set `NEXT_PUBLIC_GA_ID`.

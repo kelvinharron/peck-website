@@ -14,18 +14,16 @@ import s from './styles.module.scss';
 // ------------
 // NOTE • Mirrors decision 8 in peck-app-ios docs/REDESIGN_DIRECTION.md
 const FREE = [
-	'Full logging, every meal, forever',
-	'3 estimates a day from your own words, with macros',
-	'A few questions to Peck each day',
+	'Manual logging, food search and barcode scanning',
+	'One AI suggestion a day for a meal estimate or extra food details',
 	'One full coaching note a day',
-	'Ads only inside sheets, never on Today',
+	'Trends, body journal and export',
 ];
 
 const PLUS = [
-	'Unlimited estimates from words and photos',
+	'Unlimited AI suggestions',
 	'Every coaching note, in full',
-	'Ask Peck anything, whenever you like',
-	'No ads anywhere',
+	'Photo logging',
 	'Home Screen and Lock Screen widgets',
 ];
 
@@ -65,16 +63,18 @@ const Plans = () => {
 				</Col>
 
 				<Col as='article' $m='4/7' $l='7/12' className={s.plan} data-plus data-reveal='late'>
-					<span className={s.badge}>Try it free for a week</span>
+					<span className={s.badge}>Yearly plan trial</span>
 					<h3 className={s.planName}>Plus</h3>
-					<p className={s.planNote}>The whole coach, all day, no limits.</p>
+					<p className={s.planNote}>Log from a photo and read every daily note.</p>
 					<ul className={s.list}>
 						{PLUS.map(item => (
 							<li key={item}>{item}</li>
 						))}
 					</ul>
 					<p className={s.small}>
-						Monthly or yearly. The free week ends by itself, so there&rsquo;s no surprise.
+						Choose monthly or yearly. Eligible new subscribers get a week free on the yearly plan. It renews
+						at the yearly price unless you cancel at least 24 hours before the trial ends in your Apple
+						Account.
 					</p>
 				</Col>
 			</Grid>
