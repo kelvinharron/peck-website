@@ -1,8 +1,7 @@
 'use client';
 
-import { GlobalContext } from '@parts/Contexts';
 import Mascot from '@parts/Mascot';
-import { type MouseEvent, use, useEffect, useState } from 'react';
+import { type MouseEvent, useEffect, useState } from 'react';
 // Imports
 // ------------
 import { appStoreUrl, asset } from '@/config';
@@ -26,8 +25,6 @@ const SCROLLED_PX = 24;
 // Component
 // ------------
 const Header = (_props: I.HeaderProps) => {
-	const { lenisRef } = use(GlobalContext);
-
 	// State
 	const [isScrolled, setIsScrolled] = useState(false);
 
@@ -46,12 +43,14 @@ const Header = (_props: I.HeaderProps) => {
 	const scrollToSection = (event: MouseEvent<HTMLAnchorElement>) => {
 		const link = event.currentTarget;
 		const target = document.getElementById(link.hash.slice(1));
-		const lenis = lenisRef.current?.lenis;
-		if (!target || !lenis || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+		if (!target || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 
 		event.preventDefault();
 		if (location.hash !== link.hash) history.pushState(null, '', link.hash);
-		lenis.scrollTo(target, { duration: 0.8 });
+		target.scrollIntoView({
+			behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+			block: 'start',
+		});
 	};
 
 	// Render

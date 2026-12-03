@@ -14,9 +14,10 @@ for (const reducedMotion of ['no-preference', 'reduce'] as const) {
 			const target = page.locator(`#${id}`);
 			await expect.poll(() => target.evaluate(el => Math.abs(el.getBoundingClientRect().top))).toBeLessThan(3);
 			if (id !== 'top') {
-				const heading = await target.getByRole('heading', { level: 2 }).boundingBox();
-				const header = await nav.boundingBox();
-				expect(heading!.y).toBeGreaterThan(header!.y + header!.height);
+				const heading = target.getByRole('heading', { level: 2 });
+				const headingTop = await heading.evaluate(el => el.getBoundingClientRect().top);
+				const navBottom = await nav.evaluate(el => el.getBoundingClientRect().bottom);
+				expect(headingTop).toBeGreaterThan(navBottom);
 			}
 		}
 	});
