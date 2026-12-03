@@ -18,7 +18,7 @@ import s from './styles.module.scss';
 // NOTE • The hero is sticky; everything after it is one sheet that slides up
 // over it, with a grabber, like a sheet in the app
 const Home = (_props: I.HomeProps) => (
-	<div className={s.jacket}>
+	<div id='top' className={s.jacket}>
 		<Hero />
 
 		<div className={s.sheet}>

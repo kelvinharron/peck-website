@@ -16,11 +16,19 @@
 .bar {
 	display: flex;
 	align-items: center;
-	gap: var(--gap-l);
+	flex-wrap: wrap;
+	gap: 0 var(--gap-s);
 	width: 100%;
 	max-width: 132rem;
 	padding: 0.8rem 0.8rem 0.8rem 1.4rem;
-	border-radius: var(--br-round);
+	border-radius: var(--br-m);
+
+	@include bp(m) {
+		flex-wrap: nowrap;
+		gap: var(--gap-l);
+		border-radius: var(--br-round);
+	}
+
 	pointer-events: auto;
 	transition:
 		background var(--time-m) linear,
@@ -52,19 +60,30 @@
 }
 
 .links {
-	display: none;
-	gap: var(--gap-xs);
+	display: flex;
+	order: 1;
+	width: 100%;
+	justify-content: space-between;
+	gap: 0;
 	margin-inline: auto;
 
 	@include bp(m) {
-		display: flex;
+		order: 0;
+		width: auto;
+		gap: var(--gap-xs);
 	}
 
 	a {
 		@include captionL;
 
-		display: block;
-		padding: 0.8rem 1.4rem;
+		display: grid;
+		align-items: center;
+		min-height: 4.4rem;
+		padding-inline: var(--gap-xs);
+
+		@include bp(m) {
+			padding-inline: 1.4rem;
+		}
 		border-radius: var(--br-round);
 		font-weight: var(--weight-bold);
 		color: var(--ui-muted);

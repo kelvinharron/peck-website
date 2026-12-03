@@ -106,12 +106,15 @@ const Hero = () => {
 
 	// Render
 	return (
-		<header ref={jacketRef} id='top' className={s.jacket}>
+		<header ref={jacketRef} className={s.jacket}>
 			<Grid $isFixed className={s.grid}>
 				<Col $m='1/7' $l='1/8' className={s.copy} data-hero-copy>
-					<p className={s.eyebrow} data-hero-in>
-						<span className={s.dot} /> Meet Peck, for iPhone
-					</p>
+					<div className={s.tags} data-hero-in>
+						<p className={s.eyebrow}>
+							<span className={s.dot} /> Meet Peck, for iPhone
+						</p>
+						<span className={s.eyebrow}>iPhone Duo supported</span>
+					</div>
 
 					<h1 className={s.title} data-hero-in>
 						Calorie counting, <em>minus the counting.</em>

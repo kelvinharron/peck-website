@@ -37,6 +37,12 @@
 	}
 }
 
+.tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--gap-s);
+}
+
 .eyebrow {
 	@include eyebrow;
 }

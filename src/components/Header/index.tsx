@@ -1,10 +1,11 @@
 'use client';
 
+import { GlobalContext } from '@parts/Contexts';
 import Mascot from '@parts/Mascot';
-import { useEffect, useState } from 'react';
+import { type MouseEvent, use, useEffect, useState } from 'react';
 // Imports
 // ------------
-import { appStoreUrl } from '@/config';
+import { appStoreUrl, asset } from '@/config';
 
 // Styles + Interfaces
 // ------------
@@ -25,6 +26,8 @@ const SCROLLED_PX = 24;
 // Component
 // ------------
 const Header = (_props: I.HeaderProps) => {
+	const { lenisRef } = use(GlobalContext);
+
 	// State
 	const [isScrolled, setIsScrolled] = useState(false);
 
@@ -40,11 +43,22 @@ const Header = (_props: I.HeaderProps) => {
 		return () => document.removeEventListener('scroll', handleScroll, { capture: true });
 	}, []);
 
+	const scrollToSection = (event: MouseEvent<HTMLAnchorElement>) => {
+		const link = event.currentTarget;
+		const target = document.getElementById(link.hash.slice(1));
+		const lenis = lenisRef.current?.lenis;
+		if (!target || !lenis || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+		event.preventDefault();
+		if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+		lenis.scrollTo(target, { duration: 0.8 });
+	};
+
 	// Render
 	return (
 		<header className={s.jacket} data-scrolled={isScrolled}>
 			<nav className={s.bar} aria-label='Main'>
-				<a className={s.brand} href='#top' aria-label='Peck, back to top'>
+				<a className={s.brand} href={asset('/#top')} onClick={scrollToSection} aria-label='Peck, back to top'>
 					<span className={s.logo}>
 						<Mascot mood='hello' />
 					</span>
@@ -54,7 +68,9 @@ const Header = (_props: I.HeaderProps) => {
 				<ul className={s.links}>
 					{LINKS.map(link => (
 						<li key={link.href}>
-							<a href={link.href}>{link.label}</a>
+							<a href={asset(`/${link.href}`)} onClick={scrollToSection}>
+								{link.label}
+							</a>
 						</li>
 					))}
 				</ul>
