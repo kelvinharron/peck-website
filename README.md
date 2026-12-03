@@ -1,6 +1,6 @@
 # Peck website
 
-The marketing site for [Peck](https://apps.apple.com/app/id6760778069), built on [Tackl](https://github.com/12-Studio/Tackl) 5.2 (Next.js 16, SCSS modules, GSAP + Lenis) and published to GitHub Pages as a static export.
+The marketing site for [Peck](https://apps.apple.com/app/id6760778069), built on [Tackl](https://github.com/12-Studio/Tackl) 5.2.1 (Next.js 16, SCSS modules, GSAP + Lenis) and published to GitHub Pages as a static export.
 
 ## Run it
 
