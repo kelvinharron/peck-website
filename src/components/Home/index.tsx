@@ -11,7 +11,6 @@ import type * as I from './interface';
 import Letter from './Letter';
 import Outro from './Outro';
 import Plans from './Plans';
-import Privacy from './Privacy';
 import s from './styles.module.scss';
 
 // Component
@@ -28,7 +27,6 @@ const Home = (_props: I.HomeProps) => (
 			<Composer />
 			<Day />
 			<Features />
-			<Privacy />
 			<Plans />
 			<Faq />
 			<Outro />

@@ -29,11 +29,13 @@
 	}
 }
 
-.soon {
-	@include captionL;
+.android {
+	display: grid;
+	justify-items: center;
 
-	padding: 0.8rem 1.4rem;
-	border: 1px dashed var(--ui-chip-border);
-	border-radius: var(--br-round);
-	color: var(--ui-muted);
+	small {
+		@include captionS;
+
+		color: var(--ui-muted);
+	}
 }

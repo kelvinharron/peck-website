@@ -2,7 +2,7 @@
 // ------------
 
 import { cx } from '@utils/cx';
-import { appStoreUrl, asset } from '@/config';
+import { appStoreUrl, asset, googlePlayUrl } from '@/config';
 
 // Styles + Interfaces
 // ------------
@@ -19,6 +19,12 @@ const StoreBadges = ({ className, isCentered = false }: I.StoreBadgesProps) => (
 				<img src={asset('/app-store-badge.svg')} alt='' width={150} height={50} />
 			</picture>
 		</a>
+		<div className={s.android}>
+			<a className={s.badge} href={googlePlayUrl} aria-label='Get Peck on Google Play'>
+				<img src={asset('/google-play-badge.png')} alt='' width={646} height={250} />
+			</a>
+			<small>2.0 coming soon to Android</small>
+		</div>
 	</div>
 );
 

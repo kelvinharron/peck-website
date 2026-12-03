@@ -22,5 +22,4 @@ Work left on the Tackl rebuild. Tick items off in the PR that does them.
 ## Tidy-up
 
 - [ ] Delete the old site's unused screenshots (`public/shot-daily*.png`, `public/shot-home*.png`) once nothing external links to them.
-- [ ] Add a Google Play badge once a public listing is confirmed.
 - [ ] If analytics are added, restore Tackl's CookieBar (see `app/(site)/Providers.tsx`) and set `NEXT_PUBLIC_GA_ID`.

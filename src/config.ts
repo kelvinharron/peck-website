@@ -18,3 +18,4 @@ export const asset = (path: string) => `${basePath}${path}`;
 
 // SECTION • Peck links
 export const appStoreUrl = 'https://apps.apple.com/app/id6760778069';
+export const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.kelvinharron.peck_app';
