@@ -16,13 +16,13 @@ import s from './styles.module.scss';
 const FREE = [
 	'Manual logging, food search and barcode scanning',
 	'One AI suggestion a day for a meal estimate or extra food details',
-	'One full coaching note a day',
+	'One full note from Peck a day',
 	'Trends, body journal and export',
 ];
 
 const PLUS = [
 	'Unlimited AI suggestions',
-	'Every coaching note, in full',
+	'Every note from Peck, in full',
 	'Photo logging',
 	'Home Screen and Lock Screen widgets',
 ];

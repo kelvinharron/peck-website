@@ -82,7 +82,7 @@ const Day = () => {
 				<Col $m='1/7' $l='1/9' className={s.head}>
 					<p className={s.eyebrow}>An illustrated day with Peck</p>
 					<h2 id='day-title' className={s.title}>
-						A coach that walks your day <em>with you.</em>
+						Your food guide, <em>one meal at a time.</em>
 					</h2>
 				</Col>
 			</Grid>

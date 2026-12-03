@@ -1,6 +1,6 @@
 # Peck
 
-> Peck is a friendly calorie and macro coach for iPhone. Describe a meal in your own words or, with Plus, use a photo, and Peck estimates calories, protein, carbs and fat, then talks you through your day. The diary stays on the iPhone. Optional estimates send selected meal information to Google Gemini with permission.
+> Peck is a friendly food guide for iPhone. Describe a meal in your own words or, with Plus, use a photo, and Peck estimates calories, protein, carbs and fat, then talks you through your day. The diary stays on the iPhone. Optional estimates send selected meal information to Google Gemini with permission.
 
 ## Pages
 
