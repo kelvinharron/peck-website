@@ -1,0 +1,41 @@
+.jacket {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--gap-m) var(--gap-l);
+
+	&[data-centered='true'] {
+		justify-content: center;
+	}
+}
+
+.badge {
+	display: block;
+	border-radius: 1rem;
+	transition: transform var(--time-spring) var(--easing-spring);
+
+	img {
+		display: block;
+		height: 5rem;
+		width: auto;
+	}
+
+	&:hover {
+		transform: translateY(-2px) scale(1.03);
+	}
+
+	&:active {
+		transform: scale(0.97);
+	}
+}
+
+.android {
+	display: grid;
+	justify-items: center;
+
+	small {
+		@include captionS;
+
+		color: var(--ui-muted);
+	}
+}
