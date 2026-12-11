@@ -11,7 +11,7 @@ import s from './styles.module.scss';
 
 // Constants
 // ------------
-// NOTE • PeckDay screenshots are iPhone 17 Pro captures (1206 × 2622), resized
+// NOTE • PeckDay screenshots are iPhone 18 Pro captures (1206 × 2622), resized
 const SHOT_WIDTH = 780;
 const SHOT_HEIGHT = 1696;
 

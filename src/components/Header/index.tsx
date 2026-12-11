@@ -14,7 +14,7 @@ import s from './styles.module.scss';
 // Constants
 // ------------
 const LINKS = [
-	{ href: '#how', label: 'How it works' },
+	{ href: '#day', label: 'An illustrated day with Peck' },
 	{ href: '#features', label: 'Why Peck' },
 	{ href: '#plus', label: 'Plus' },
 	{ href: '#faq', label: 'FAQ' },

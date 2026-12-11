@@ -34,10 +34,6 @@ const QUESTIONS = [
 		a: 'Yes. You can log manually, scan barcodes and track your totals for free. Plus adds photo estimates, unlimited AI suggestions and widgets.',
 	},
 	{
-		q: 'Which languages does Peck speak?',
-		a: 'English, Español, Català, Français and Português, in the iPhone app.',
-	},
-	{
 		q: 'Is Peck medical advice?',
 		a: 'No. Peck is a friendly guide for everyday eating. If you have a medical condition, are pregnant or have a history of disordered eating, please talk to a professional first.',
 	},

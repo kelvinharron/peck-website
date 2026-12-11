@@ -1,6 +1,5 @@
 // Imports
 // ------------
-import Composer from './Composer';
 import Day from './Day';
 import Faq from './Faq';
 import Features from './Features';
@@ -8,7 +7,6 @@ import Hero from './Hero';
 // Styles + Interfaces
 // ------------
 import type * as I from './interface';
-import Letter from './Letter';
 import Outro from './Outro';
 import Plans from './Plans';
 import s from './styles.module.scss';
@@ -23,8 +21,6 @@ const Home = (_props: I.HomeProps) => (
 
 		<div className={s.sheet}>
 			<span className={s.grabber} aria-hidden='true' />
-			<Letter />
-			<Composer />
 			<Day />
 			<Features />
 			<Plans />

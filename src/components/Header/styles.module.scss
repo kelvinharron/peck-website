@@ -78,6 +78,8 @@
 
 		display: grid;
 		align-items: center;
+		text-align: center;
+		text-wrap: balance;
 		min-height: 4.4rem;
 		padding-inline: var(--gap-xs);
 

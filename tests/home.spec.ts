@@ -7,7 +7,7 @@ import { expect, test } from '@playwright/test';
 test('leads with the pitch and links to the App Store', async ({ page }) => {
 	await page.goto('/');
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText(/minus the counting/);
-	await expect(page.getByRole('heading', { name: /about breakfast/ })).toBeVisible();
+	await expect(page.getByRole('heading', { name: /one meal at a time/ })).toBeVisible();
 	await expect(page.getByRole('link', { name: 'Built with Tackl' })).toHaveAttribute(
 		'href',
 		'https://github.com/12-Studio/Tackl'
@@ -18,11 +18,13 @@ test('leads with the pitch and links to the App Store', async ({ page }) => {
 	);
 });
 
-test('the composer demo grows an estimate out of the bar', async ({ page }) => {
-	await page.goto('/');
-	await page.locator('#how').scrollIntoViewIfNeeded();
-	// NOTE • The card is always in the DOM — data-show is what puts it on screen
-	await expect(page.locator('#how [data-show="true"]', { hasText: 'About 405 kcal' })).toHaveCount(1, {
-		timeout: 10_000,
+for (const width of [375, 1440]) {
+	test(`opens the illustrated day from the header at ${width}px`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 900 });
+		await page.goto('/');
+		await expect(page.locator('#pal, #how')).toHaveCount(0);
+		await page.getByRole('link', { name: 'An illustrated day with Peck' }).click();
+		await expect(page).toHaveURL(/#day$/);
+		await expect(page.locator('#day-title')).toBeInViewport();
 	});
-});
+}

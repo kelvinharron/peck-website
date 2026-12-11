@@ -169,8 +169,8 @@ const Hero = () => {
 				</Col>
 			</Grid>
 
-			<a className={s.scrollCue} href='#pal'>
-				<span>Scroll, there's a letter for you</span>
+			<a className={s.scrollCue} href='#day'>
+				<span>Scroll to see a day with Peck</span>
 				<i aria-hidden='true' />
 			</a>
 		</header>

@@ -9,6 +9,7 @@ import { useReveal } from '@utils/useReveal';
 import Grid, { Col } from '@waffl';
 import gsap from 'gsap';
 import { useRef } from 'react';
+import { asset } from '@/config';
 
 // Styles
 // ------------
@@ -25,7 +26,12 @@ const MACROS = [
 	{ key: 'fat', label: 'Fat', eaten: 34, target: 74 },
 ];
 
-const WAYS = ['Favourites', 'Search foods', 'Scan a barcode', 'Snap a photo'];
+const WAYS = [
+	{ label: 'Favourites', detail: 'Pick a saved food' },
+	{ label: 'Food search', detail: 'Look up an ingredient' },
+	{ label: 'Barcode scan', detail: 'Log packaged food' },
+	{ label: 'Photo estimate', detail: 'With Peck Plus' },
+];
 const LANGUAGES = ['English', 'Español', 'Català', 'Français', 'Português'];
 const RING_RADIUS = 52;
 const RING_LENGTH = 2 * Math.PI * RING_RADIUS;
@@ -166,7 +172,10 @@ const Features = () => {
 					</p>
 					<ul className={s.menu}>
 						{WAYS.map(way => (
-							<li key={way}>{way}</li>
+							<li key={way.label}>
+								<strong>{way.label}</strong>
+								<span>{way.detail}</span>
+							</li>
 						))}
 					</ul>
 				</Col>
@@ -177,18 +186,42 @@ const Features = () => {
 						If you connect Apple Health, Peck can show your steps and last night’s sleep alongside your
 						meals.
 					</p>
-					<span className={s.pill}>Up after 7h 20m in bed</span>
+					<dl className={s.healthStats}>
+						<div>
+							<dt>Time in bed</dt>
+							<dd>7h 20m</dd>
+						</div>
+						<div>
+							<dt>Steps today</dt>
+							<dd>7,240</dd>
+						</div>
+					</dl>
 				</Col>
 
 				<Col as='article' $m='1/4' $l='1/7' className={s.tile} data-reveal>
-					<h3 className={s.tileTitle}>Widgets for your Home Screen.</h3>
-					<p className={s.tileText}>
-						What&rsquo;s left and your last meal, right on your Home Screen and Lock Screen. A Plus perk.
-					</p>
-					<div className={s.widget} aria-hidden='true'>
-						<strong>1,182</strong>
-						<span>kcal left</span>
-						<small>Last: salmon and new potatoes</small>
+					<h3 className={s.tileTitle}>Widgets at a glance.</h3>
+					<p className={s.tileText}>See your macros on the Home Screen and Lock Screen with Peck Plus.</p>
+					<div className={s.widgets}>
+						<figure>
+							<img
+								src={asset('/app/widget-home.webp')}
+								alt='Peck Home Screen widget with macro rings and daily targets'
+								width={430}
+								height={202}
+								loading='lazy'
+							/>
+							<figcaption>Home Screen</figcaption>
+						</figure>
+						<figure>
+							<img
+								src={asset('/app/widget-lock.webp')}
+								alt='Peck Lock Screen widgets showing carbs and protein'
+								width={529}
+								height={105}
+								loading='lazy'
+							/>
+							<figcaption>Lock Screen</figcaption>
+						</figure>
 					</div>
 				</Col>
 

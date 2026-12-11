@@ -8,7 +8,7 @@ for (const reducedMotion of ['no-preference', 'reduce'] as const) {
 		await page.goto('/');
 		await expect(page.getByText('iPhone Duo supported')).toBeVisible();
 		const nav = page.getByRole('navigation', { name: 'Main' });
-		for (const id of ['how', 'features', 'plus', 'faq', 'top']) {
+		for (const id of ['day', 'features', 'plus', 'faq', 'top']) {
 			await nav.locator(`a[href$="#${id}"]`).tap();
 			await expect(page).toHaveURL(new RegExp(`#${id}$`));
 			const target = page.locator(`#${id}`);
