@@ -1,16 +1,15 @@
 // Site Configuration
 // ------------
 // NOTE • The canonical site URL — single source for metadataBase (SEO),
-// sitemap.xml and robots.txt. Defaults to the GitHub Pages home; set
+// sitemap.xml and robots.txt. Defaults to the production domain; set
 // NEXT_PUBLIC_SITE_URL to move it (e.g. a custom domain).
-const GITHUB_PAGES_URL = 'https://kelvinharron.github.io/peck-website';
+const PRODUCTION_URL = 'https://peck.kelvinharron.com';
 
 export const isSiteUrlConfigured = true;
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || GITHUB_PAGES_URL).replace(/\/+$/, '');
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || PRODUCTION_URL).replace(/\/+$/, '');
 
-// NOTE • The path the static export is served under ('/peck-website' on
-// GitHub Pages, '' locally). next.config.js applies it to routes and _next
+// NOTE • The path the static export is served under (empty on the custom domain and locally). next.config.js applies it to routes and _next
 // assets; files in public/ referenced by hand go through asset().
 export const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 

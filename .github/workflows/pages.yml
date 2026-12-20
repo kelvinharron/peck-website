@@ -20,8 +20,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      NEXT_PUBLIC_BASE_PATH: /peck-website
-      NEXT_PUBLIC_SITE_URL: https://kelvinharron.github.io/peck-website
+      NEXT_PUBLIC_SITE_URL: https://peck.kelvinharron.com
     steps:
       - uses: actions/checkout@v6
 
