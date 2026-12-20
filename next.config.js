@@ -69,8 +69,7 @@ const securityHeaders = [
 
 // Static export
 // ------------
-// NOTE • The site is plain files on GitHub Pages, served under /peck-website
-// (BASE_PATH is set by .github/workflows/pages.yml). Pages can't send
+// NOTE • The site is plain files on GitHub Pages, served at the domain root. Pages can't send
 // response headers, so the security headers above apply to `next dev` only.
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 

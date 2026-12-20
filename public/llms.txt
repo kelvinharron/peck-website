@@ -4,10 +4,10 @@
 
 ## Pages
 
-- [Home](https://kelvinharron.github.io/peck-website/): What Peck is, how logging works, Free and Plus, and the FAQ.
-- [Privacy policy](https://kelvinharron.github.io/peck-website/privacy-policy.html): How Peck handles data (also in Spanish, Catalan, French and Portuguese).
+- [Home](https://peck.kelvinharron.com/): What Peck is, how logging works, Free and Plus, and the FAQ.
+- [Privacy policy](https://peck.kelvinharron.com/privacy-policy.html): How Peck handles data (also in Spanish, Catalan, French and Portuguese).
 - [App Store](https://apps.apple.com/app/id6760778069): Download Peck for iPhone.
 
 ## Optional
 
-- [Sitemap](https://kelvinharron.github.io/peck-website/sitemap.xml): Every page on the site.
+- [Sitemap](https://peck.kelvinharron.com/sitemap.xml): Every page on the site.

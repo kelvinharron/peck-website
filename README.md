@@ -17,7 +17,7 @@ bun run dev           # http://localhost:3000
 | `bun run lint` / `type-check` | Biome + Stylelint / TypeScript |
 | `bun run test` | Playwright against the built export |
 
-`.github/workflows/pages.yml` builds with `NEXT_PUBLIC_BASE_PATH=/peck-website` and deploys on push to `main` (Pages source must be "GitHub Actions").
+`.github/workflows/pages.yml` builds for the root of `https://peck.kelvinharron.com` and deploys on push to `main` (Pages source must be "GitHub Actions").
 
 ## Where things live
 
