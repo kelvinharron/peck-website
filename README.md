@@ -21,9 +21,13 @@ bun run dev           # http://localhost:3000
 
 Production is [peck.kelvinharron.com](https://peck.kelvinharron.com/). Cloudflare manages a DNS-only CNAME from `peck` to `peck-9d692.web.app`. Firebase manages the certificate. Keep the GitHub Pages custom domain attached so old GitHub links continue to redirect.
 
-Use a clean checkout of current main and Node 24. Sign in once with `npx firebase-tools@16.0.1 login` using an account with Hosting access to `peck-9d692`. Run `bun install --frozen-lockfile`, then `bun run deploy:hosting`. The command builds a fresh export and deploys only Hosting. Check the home page, `/privacy-policy.html`, `/sitemap.xml` and `/share.png` over HTTPS.
+Every push to `main`, including a merged pull request, runs the checks in `.github/workflows/ci.yml`. Once they pass, the deploy job publishes that exact static export to Firebase Hosting and checks the public HTTPS endpoints. Pull requests only run checks. GitHub Pages is retained for old links and its workflow is manual.
 
-The existing GitHub Pages workflow does not publish to Firebase. Run the Hosting command after changes to the site merge. For rollback, use the release history on the Firebase Hosting dashboard.
+Google Cloud Workload Identity Federation lets the main branch workflow use the dedicated `peck-web-deploy` service account without a stored key. If a release fails, inspect the CI run in GitHub Actions and rerun it while the commit is still current. For rollback, use release history in the Firebase Hosting dashboard and revert the change in Git before the next release.
+
+### Manual fallback
+
+Use a clean checkout of current main and Node 24. Sign in once with `npx firebase-tools@16.0.1 login` using an account with Hosting access to `peck-9d692`. Run `bun install --frozen-lockfile`, then `bun run deploy:hosting`. The command builds a fresh export and deploys only Hosting. Check the home page, `/privacy-policy.html`, `/sitemap.xml` and `/share.png` over HTTPS.
 
 ## Where things live
 

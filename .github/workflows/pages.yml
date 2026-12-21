@@ -3,8 +3,6 @@ name: Deploy to GitHub Pages
 # NOTE • Needs Settings → Pages → Source set to "GitHub Actions" (the site
 # was previously published straight from the main branch root)
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
