@@ -1,6 +1,6 @@
 # Peck website
 
-The marketing site for [Peck](https://apps.apple.com/app/id6760778069), built on [Tackl](https://github.com/12-Studio/Tackl) 5.2.1 (Next.js 16, SCSS modules, GSAP + Lenis) and published to GitHub Pages as a static export.
+The marketing site for [Peck](https://apps.apple.com/app/id6760778069), built on [Tackl](https://github.com/12-Studio/Tackl) 5.2.1 (Next.js 16, SCSS modules, GSAP + Lenis) and published to Firebase Hosting as a static export.
 
 ## Run it
 
@@ -17,7 +17,13 @@ bun run dev           # http://localhost:3000
 | `bun run lint` / `type-check` | Biome + Stylelint / TypeScript |
 | `bun run test` | Playwright against the built export |
 
-`.github/workflows/pages.yml` builds for the root of `https://peck.kelvinharron.com` and deploys on push to `main` (Pages source must be "GitHub Actions").
+## Publish to Firebase Hosting
+
+Production is [peck.kelvinharron.com](https://peck.kelvinharron.com/). Cloudflare manages a DNS-only CNAME from `peck` to `peck-9d692.web.app`. Firebase manages the certificate. Keep the GitHub Pages custom domain attached so old GitHub links continue to redirect.
+
+Use a clean checkout of current main and Node 24. Sign in once with `npx firebase-tools@16.0.1 login` using an account with Hosting access to `peck-9d692`. Run `bun install --frozen-lockfile`, then `bun run deploy:hosting`. The command builds a fresh export and deploys only Hosting. Check the home page, `/privacy-policy.html`, `/sitemap.xml` and `/share.png` over HTTPS.
+
+The existing GitHub Pages workflow does not publish to Firebase. Run the Hosting command after changes to the site merge. For rollback, use the release history on the Firebase Hosting dashboard.
 
 ## Where things live
 
