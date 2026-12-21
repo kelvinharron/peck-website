@@ -18,6 +18,7 @@
 	"scripts": {
 		"dev": "bun run styles && next dev --turbopack",
 		"build": "bun run styles && next build",
+		"deploy:hosting": "NEXT_PUBLIC_SITE_URL=https://peck.kelvinharron.com CONTEXT=production bun run build && npx --yes firebase-tools@16.0.1 deploy --only hosting --project peck-9d692",
 		"start": "bun run serve",
 		"lint": "biome check . && stylelint \"**/*.scss\"",
 		"lint:fix": "biome check --write . && stylelint \"**/*.scss\" --fix",

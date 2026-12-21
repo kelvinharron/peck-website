@@ -69,8 +69,8 @@ const securityHeaders = [
 
 // Static export
 // ------------
-// NOTE • The site is plain files on GitHub Pages, served at the domain root. Pages can't send
-// response headers, so the security headers above apply to `next dev` only.
+// NOTE • Firebase Hosting serves the export at the domain root. Production headers
+// live in firebase.json. The settings above apply to `next dev` only.
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 /** @type {import('next').NextConfig} */

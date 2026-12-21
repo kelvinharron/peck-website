@@ -102,3 +102,6 @@ storybook-static
 /test-results/
 /playwright-report/
 /playwright/.cache/
+
+.firebase/
+firebase-debug*.log
