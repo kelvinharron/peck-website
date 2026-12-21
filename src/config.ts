@@ -5,7 +5,7 @@
 // NEXT_PUBLIC_SITE_URL to move it (e.g. a custom domain).
 const PRODUCTION_URL = 'https://peck.kelvinharron.com';
 
-export const isSiteUrlConfigured = true;
+export const isProduction = !process.env.CONTEXT || process.env.CONTEXT === 'production';
 
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || PRODUCTION_URL).replace(/\/+$/, '');
 
@@ -18,3 +18,11 @@ export const asset = (path: string) => `${basePath}${path}`;
 // SECTION • Peck links
 export const appStoreUrl = 'https://apps.apple.com/app/id6760778069';
 export const googlePlayUrl = 'https://play.google.com/store/apps/details?id=com.kelvinharron.peck_app';
+
+export const privacyPolicies = [
+	{ href: '/privacy-policy.html', label: 'English', lang: 'en' },
+	{ href: '/privacy-policy-es.html', label: 'Español', lang: 'es' },
+	{ href: '/privacy-policy-ca.html', label: 'Català', lang: 'ca' },
+	{ href: '/privacy-policy-fr.html', label: 'Français', lang: 'fr' },
+	{ href: '/privacy-policy-pt.html', label: 'Português', lang: 'pt' },
+];
