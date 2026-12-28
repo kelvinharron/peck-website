@@ -92,7 +92,7 @@ const Features = () => {
 						Why Peck
 					</p>
 					<h2 id='features-title' className={s.title} data-reveal>
-						What’s in <em>my diary?</em>
+						What’s in <em>my food diary?</em>
 					</h2>
 				</Col>
 			</Grid>
@@ -101,7 +101,8 @@ const Features = () => {
 				<Col as='article' $m='1/7' $l='1/8' className={s.tile} data-tone='bubble' data-reveal>
 					<h3 className={s.tileTitle}>Words first, numbers second.</h3>
 					<p className={s.tileText}>
-						Peck sums up your day in a sentence. The maths is there when you want it.
+						Read <a href={asset('/food-diary-with-feedback/')}>daily feedback</a> alongside your meals. Tap
+						for your calorie and macro totals.
 					</p>
 					<div className={s.quote}>
 						<span className={s.quoteMascot}>
@@ -165,10 +166,11 @@ const Features = () => {
 				</Col>
 
 				<Col as='article' $m='4/7' $l='5/9' className={s.tile} data-reveal='late'>
-					<h3 className={s.tileTitle}>Say it, snap it, scan it.</h3>
+					<h3 className={s.tileTitle}>Type it, snap it, scan it.</h3>
 					<p className={s.tileText}>
-						Search for a food, scan its barcode or pick a favourite. With Plus, you can also log from a
-						photo.
+						<a href={asset('/log-meals-by-text/')}>Log meals by typing</a> or use the{' '}
+						<a href={asset('/free-barcode-scanner/')}>free barcode scanner</a> for packaged foods. With
+						Plus, you can start with a photo.
 					</p>
 					<ul className={s.menu}>
 						{WAYS.map(way => (

@@ -3,26 +3,15 @@
 import Footer from '@parts/Footer';
 import Home from '@parts/Home';
 import PageTransition from '@parts/PageTransition';
-import { ogImageSize } from '@utils/ogImage';
-import type { Metadata } from 'next';
+import { pageMetadata } from '@utils/pageMetadata';
 import { appStoreUrl, siteUrl } from '@/config';
 
 const homeUrl = `${siteUrl}/`;
-const title = 'Peck: calorie counting, minus the counting';
+const title = 'Peck | Simple Food Diary & Calorie Tracker for iPhone';
 const description =
-	'Describe a meal in your own words and Peck estimates calories, protein, carbs and fat on your iPhone.';
+	'Type a meal to estimate calories and macros, scan barcodes for free and see how your day adds up with Peck’s evening summary. No account needed.';
 
-export const metadata: Metadata = {
-	alternates: { canonical: homeUrl },
-	openGraph: {
-		type: 'website',
-		siteName: 'Peck',
-		url: homeUrl,
-		title,
-		description,
-		images: [{ url: `${siteUrl}/share.png`, ...ogImageSize, type: 'image/png', alt: title }],
-	},
-};
+export const metadata = pageMetadata('/', title, description);
 
 const mobileApplication = {
 	'@context': 'https://schema.org',

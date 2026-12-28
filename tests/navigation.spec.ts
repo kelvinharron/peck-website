@@ -21,4 +21,16 @@ for (const reducedMotion of ['no-preference', 'reduce'] as const) {
 			}
 		}
 	});
+
+	test(`read a guide and return to the homepage features with motion set to ${reducedMotion}`, async ({ page }) => {
+		await page.emulateMedia({ reducedMotion });
+		await page.goto('/');
+		await page.locator('a[href="/log-meals-by-text/"]').click();
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Log meals by typing/);
+		await page.getByRole('link', { name: 'Free barcode scanner' }).click();
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Scan food barcodes/);
+		await page.getByRole('link', { name: 'Why Peck' }).tap();
+		await expect(page).toHaveURL(/\/#features$/);
+		await expect(page.locator('#features-title')).toBeInViewport();
+	});
 }
