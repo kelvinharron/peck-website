@@ -306,3 +306,10 @@
 		background: var(--ui-card);
 	}
 }
+
+.tileText a {
+	color: var(--ui-accent-text);
+	font-weight: var(--weight-bold);
+	text-decoration: underline;
+	text-underline-offset: 0.3rem;
+}

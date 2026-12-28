@@ -71,6 +71,17 @@ const SmoothScroll = ({ children }: I.SmoothScrollProps) => {
 	const { lenisRef } = use(GlobalContext);
 	const { isReducedMotion } = use(PerformanceContext);
 
+	// The initial anchor can be lost when hydration replaces the scroll wrapper.
+	useEffect(() => {
+		const hash = location.hash;
+		if (!hash || isReducedMotion !== matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+		const frame = requestAnimationFrame(() => {
+			if (location.hash === hash) document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+		});
+		return () => cancelAnimationFrame(frame);
+	}, [isReducedMotion]);
+
 	// NOTE • prefers-reduced-motion: skip Lenis entirely — native scrolling
 	// takes over (see the reduced-motion overrides in src/css/global.scss) and
 	// the constant rAF loop never starts. ScrollTrigger falls back to the

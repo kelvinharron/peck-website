@@ -5,6 +5,9 @@
 ## Pages
 
 - [Home](https://peck.kelvinharron.com/): What Peck is, how logging works, Free and Plus, and the FAQ.
+- [Log meals by typing](https://peck.kelvinharron.com/log-meals-by-text/): Check and correct an estimated portion.
+- [Daily feedback](https://peck.kelvinharron.com/food-diary-with-feedback/): Evening summaries and weekly reviews with Plus.
+- [Free barcode scanner](https://peck.kelvinharron.com/free-barcode-scanner/): Scan food and check serving sizes.
 - [Privacy policy](https://peck.kelvinharron.com/privacy-policy.html): How Peck handles data (also in Spanish, Catalan, French and Portuguese).
 - [App Store](https://apps.apple.com/app/id6760778069): Download Peck for iPhone.
 

@@ -121,8 +121,8 @@ const Hero = () => {
 					</h1>
 
 					<p className={s.lede} data-hero-in>
-						Tell Peck what you ate and it estimates the calories, protein, carbs and fat. Check the
-						portions, then save breakfast to your diary. With Plus, you can start with a photo.
+						Peck is a simple food diary for iPhone. Type what you ate to estimate calories and macros, scan
+						a barcode for free or log a meal from a photo with Plus.
 					</p>
 
 					<div className={s.actions} data-hero-in>

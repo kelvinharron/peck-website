@@ -1,0 +1,155 @@
+@use '../../../src/components/Home/shared' as *;
+
+.jacket {
+	width: min(112rem, 90%);
+	margin: 0 auto;
+	padding-block: 15rem var(--gap-uber);
+}
+
+.hero {
+	display: grid;
+	align-items: center;
+	gap: var(--gap-uber);
+
+	@include bp(l) {
+		grid-template-columns: 1.3fr 1fr;
+	}
+}
+
+.copy {
+	display: grid;
+	justify-items: start;
+	gap: var(--gap-l);
+}
+
+.eyebrow {
+	@include eyebrow;
+}
+
+.title {
+	@include headlineL;
+
+	text-wrap: balance;
+
+	em {
+		@include accentWord;
+
+		display: block;
+		font-style: normal;
+	}
+}
+
+.intro {
+	@include bodyL;
+
+	max-width: 39ch;
+	color: var(--ui-muted);
+}
+
+.stage {
+	position: relative;
+	display: grid;
+	place-items: center;
+
+	&::before {
+		position: absolute;
+		width: min(100%, 46rem);
+		aspect-ratio: 1;
+		border-radius: 50%;
+		background: var(--ui-bubble);
+		content: '';
+	}
+}
+
+.device {
+	width: min(74%, 27rem);
+	transform: rotate(4deg);
+}
+
+.example,
+.answer,
+.related {
+	max-width: 82rem;
+	margin-inline: auto;
+
+	p {
+		@include bodyS;
+
+		margin-top: var(--gap-s);
+		color: var(--ui-muted);
+	}
+}
+
+.example {
+	margin-block: 10rem var(--gap-huge);
+
+	h2 {
+		@include headlineS;
+
+		margin-bottom: var(--gap-xl);
+		text-wrap: balance;
+	}
+}
+
+.steps li,
+.answer {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--gap-l);
+	padding-block: var(--gap-xl);
+
+	h2,
+	h3 {
+		@include titleL;
+	}
+}
+
+.steps li {
+	border-top: 1px solid var(--ui-hairline);
+
+	span {
+		@include titleS;
+
+		display: grid;
+		place-items: center;
+		flex: 0 0 4rem;
+		height: 4rem;
+		border-radius: 50%;
+		color: var(--ui-accent-text);
+		background: var(--ui-bubble);
+	}
+}
+
+.answer {
+	@include card;
+
+	flex-direction: column;
+	padding: var(--gap-xl);
+
+	@include bp(m) {
+		flex-direction: row;
+		padding: var(--gap-huge);
+	}
+}
+
+.bird {
+	flex-shrink: 0;
+	width: 7rem;
+}
+
+.related {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: var(--gap-m);
+	margin-top: var(--gap-xl);
+
+	a {
+		@include captionL;
+
+		padding-block: var(--gap-m);
+		color: var(--ui-accent-text);
+		text-decoration: underline;
+		text-underline-offset: 0.4rem;
+	}
+}
